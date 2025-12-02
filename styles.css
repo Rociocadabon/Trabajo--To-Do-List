@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(39, 39, 39);
+    text-align: center;
+    padding-top: 30px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Input principal */
+.input {
+    width: 450px;
+    height: 50px;
+    margin: 5px;
+    padding: 0px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 18px;
+}
+
+/* Botón agregar */
+.boton-agregar {
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(255, 6, 46);
+    color: white;
+    cursor: pointer;
+}
+
+.boton-agregar:hover {
+    opacity: 0.9;
+}
+
+/* Contenedor */
+.container {
+    width: 500px;
+    margin: 20px auto;
+}
+
+/* Cada item */
+.item {
+    display: flex;
+    align-items: center;
+    background: none;
+    margin-bottom: 10px;
+}
+
+/* Input de tareas */
+.item-input {
+    width: 450px;
+    height: 50px;
+    padding: 0px 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+    background: none;
+    outline: none;
+}
+
+/* Botón editar */
+.boton-editar {
+    margin: 0px 5px;
+    border: none;
+    background: none;
+    color: #62d0ff;
+    font-size: 1.4rem;
+    font-family: Montserrat, sans-serif;
+    cursor: pointer;
+}
+
+/* Botón remover */
+.boton-remover {
+    width: 50px;
+    height: 50px;
+    margin: 0px 5px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(255, 6, 46);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
